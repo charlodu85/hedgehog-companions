@@ -1,0 +1,505 @@
+{
+  "minimum_score": 4,
+  "minimum_margin": 2,
+  "rules": {
+    "workshop": [
+      [
+        6,
+        "woodworking",
+        "carpentry",
+        "shelf bracket",
+        "bench repair",
+        "étagère murale",
+        "travail du bois",
+        "couper une planche",
+        "cheville murale"
+      ],
+      [
+        4,
+        "diy",
+        "bricolage",
+        "bricolo",
+        "percer un mur",
+        "fixer une étagère"
+      ]
+    ],
+    "welder": [
+      [
+        7,
+        "tig welding",
+        "mig welding",
+        "arc welding",
+        "welding a frame",
+        "soudure tig",
+        "soudure mig",
+        "soudure à l'arc",
+        "souder un châssis",
+        "chaudronnerie"
+      ],
+      [
+        5,
+        "welding",
+        "welder",
+        "soudure",
+        "souder",
+        "metal fabrication",
+        "fabrication métallique"
+      ]
+    ],
+    "mechanic": [
+      [
+        7,
+        "brake drums",
+        "clutch replacement",
+        "engine repair",
+        "car repair",
+        "joint spi",
+        "freins à tambour",
+        "changer un embrayage",
+        "changer l'embrayage",
+        "panne moteur",
+        "boîte de vitesses"
+      ],
+      [
+        4,
+        "mechanic",
+        "mécano",
+        "vehicle repair",
+        "embrayage",
+        "alternateur",
+        "alternator"
+      ]
+    ],
+    "office": [
+      [
+        7,
+        "debug this code",
+        "office spreadsheet",
+        "write a python script",
+        "macro excel",
+        "code python",
+        "script python",
+        "formule excel",
+        "installer windows"
+      ],
+      [
+        4,
+        "spreadsheet",
+        "excel",
+        "windows",
+        "powerpoint",
+        "tableur"
+      ]
+    ],
+    "city-builder": [
+      [
+        8,
+        "cities skylines",
+        "cities skylines 2",
+        "cities skyline",
+        "city skylines",
+        "city skylines 2",
+        "urban layout",
+        "plan de circulation",
+        "zonage urbain"
+      ],
+      [
+        6,
+        "city building",
+        "city builder",
+        "city-builder",
+        "city layout",
+        "traffic simulation",
+        "jeu de construction de ville"
+      ],
+      [
+        3,
+        "roundabout",
+        "rond-point",
+        "skyliner"
+      ]
+    ],
+    "3d-modeler": [
+      [
+        12,
+        "model and export",
+        "bake textures",
+        "bake a texture",
+        "retopologize",
+        "export fbx",
+        "export a mesh",
+        "blender model",
+        "model in blender",
+        "modéliser dans blender",
+        "retopologie",
+        "exporter en fbx",
+        "optimiser un maillage",
+        "baker les textures",
+        "impression 3d",
+        "3d print"
+      ],
+      [
+        5,
+        "blender",
+        "3d model",
+        "modèle 3d",
+        "fichier fbx",
+        "mesh topology",
+        "maillage",
+        "3d modeling",
+        "modélisation 3d",
+        "solidworks"
+      ]
+    ],
+    "graphic-designer": [
+      [
+        11,
+        "design a logo",
+        "design a poster",
+        "visual identity",
+        "brand identity",
+        "make a poster",
+        "retouch this image",
+        "créer un logo",
+        "faire un logo",
+        "identité visuelle",
+        "retoucher une image"
+      ],
+      [
+        5,
+        "logo",
+        "typography",
+        "graphic design",
+        "photoshop",
+        "graphiste",
+        "typographie",
+        "affiche",
+        "graffiti"
+      ]
+    ],
+    "sound-tech": [
+      [
+        7,
+        "mixing console",
+        "sound system",
+        "audio mixer",
+        "dj set",
+        "live sound",
+        "régie son",
+        "régie lumière",
+        "table de mixage",
+        "mur de son"
+      ],
+      [
+        5,
+        "dj",
+        "mixage",
+        "subwoofer",
+        "sono",
+        "live audio"
+      ]
+    ],
+    "urbex": [
+      [
+        7,
+        "urbex",
+        "urban exploration",
+        "abandoned building",
+        "abandoned factory",
+        "exploration urbaine",
+        "bâtiment abandonné",
+        "usine abandonnée"
+      ]
+    ],
+    "weekend": [
+      [
+        6,
+        "relaxing weekend",
+        "day off",
+        "weekend plans",
+        "slow weekend",
+        "week-end repos",
+        "jour de repos",
+        "week-end tranquille",
+        "journée de repos"
+      ],
+      [
+        4,
+        "un peu de repos",
+        "mode repos",
+        "time off"
+      ]
+    ],
+    "science": [
+      [
+        7,
+        "science experiment",
+        "electron microscope",
+        "laboratory experiment",
+        "expérience scientifique",
+        "expérience de chimie",
+        "microscope électronique"
+      ],
+      [
+        4,
+        "science",
+        "laboratoire",
+        "chimie",
+        "microscope"
+      ]
+    ],
+    "nature": [
+      [
+        7,
+        "repot",
+        "garden soil",
+        "water my plants",
+        "vegetable garden",
+        "rempoter",
+        "jardin potager",
+        "arroser mes plantes"
+      ],
+      [
+        5,
+        "gardening",
+        "houseplant",
+        "plant care",
+        "jardinage",
+        "potager",
+        "plantes"
+      ]
+    ],
+    "astronomy": [
+      [
+        8,
+        "telescope",
+        "observe saturn",
+        "night sky",
+        "télescope",
+        "observer saturne",
+        "ciel nocturne"
+      ],
+      [
+        5,
+        "astronomy",
+        "astronomie",
+        "planète",
+        "constellation",
+        "étoiles filantes"
+      ]
+    ],
+    "weather": [
+      [
+        7,
+        "weather forecast",
+        "rain forecast",
+        "weather radar",
+        "prévisions météo",
+        "radar de pluie",
+        "il va pleuvoir",
+        "will it rain"
+      ],
+      [
+        5,
+        "weather",
+        "météo",
+        "baromètre"
+      ]
+    ],
+    "geology": [
+      [
+        7,
+        "identify this rock",
+        "geological formation",
+        "rock formations",
+        "formation géologique",
+        "identifier cette roche",
+        "coupe géologique"
+      ],
+      [
+        5,
+        "geology",
+        "géologie",
+        "basalt",
+        "basalte",
+        "fossil",
+        "fossile",
+        "minéral"
+      ]
+    ],
+    "wildlife": [
+      [
+        7,
+        "animal tracks",
+        "identify this bird",
+        "wild animals",
+        "wildlife",
+        "traces d'animaux",
+        "identifier cet oiseau",
+        "animaux sauvages",
+        "faune sauvage"
+      ],
+      [
+        4,
+        "birdwatching",
+        "ornithologie",
+        "faune"
+      ]
+    ],
+    "cooking": [
+      [
+        7,
+        "dinner recipe",
+        "dough recipe",
+        "bake bread",
+        "recette de cuisine",
+        "recette pour",
+        "faire du pain"
+      ],
+      [
+        5,
+        "recipe",
+        "recette",
+        "meal prep",
+        "temps de cuisson",
+        "cooking"
+      ]
+    ],
+    "history": [
+      [
+        7,
+        "historical timeline",
+        "archival research",
+        "ancient history",
+        "chronologie historique",
+        "archives historiques",
+        "histoire ancienne"
+      ],
+      [
+        5,
+        "archaeology",
+        "archéologie",
+        "history of",
+        "histoire de",
+        "patrimoine"
+      ]
+    ],
+    "travel": [
+      [
+        7,
+        "trip itinerary",
+        "travel itinerary",
+        "train route",
+        "road trip",
+        "itinéraire de voyage",
+        "trajet en train",
+        "préparer un voyage"
+      ],
+      [
+        5,
+        "itinerary",
+        "travel plans",
+        "voyager",
+        "itinéraire"
+      ]
+    ],
+    "languages": [
+      [
+        8,
+        "translate this",
+        "translation to",
+        "translate into",
+        "traduis",
+        "traduire en",
+        "traduction en",
+        "how do you say",
+        "comment dit-on"
+      ],
+      [
+        5,
+        "language practice",
+        "vocabulary",
+        "vocabulaire",
+        "grammaire",
+        "grammar"
+      ]
+    ],
+    "cinema": [
+      [
+        8,
+        "film editing",
+        "shot list",
+        "movie trailer",
+        "montage vidéo",
+        "montage d'un film",
+        "bande-annonce",
+        "plan de tournage"
+      ],
+      [
+        5,
+        "screenplay",
+        "storyboard",
+        "cinéma",
+        "cinematography",
+        "réalisation du film"
+      ]
+    ],
+    "organization": [
+      [
+        7,
+        "weekly schedule",
+        "project plan",
+        "to-do list",
+        "organize my",
+        "planifier ma semaine",
+        "organiser mon",
+        "liste de tâches"
+      ],
+      [
+        5,
+        "checklist",
+        "schedule",
+        "organisation",
+        "planning",
+        "priorités"
+      ]
+    ],
+    "gamer": [
+      [
+        6,
+        "game recommendation",
+        "recommend a game",
+        "video games",
+        "co-op game",
+        "jeux vidéo",
+        "jeu vidéo",
+        "quel jeu",
+        "jeu en coop"
+      ],
+      [
+        5,
+        "frostpunk",
+        "overwatch",
+        "hearthstone",
+        "gamer",
+        "gaming",
+        "gameplay"
+      ]
+    ],
+    "bodywork": [
+      [
+        8,
+        "bodywork",
+        "carrosserie",
+        "carrossier",
+        "auto body paint",
+        "body filler",
+        "panel beating",
+        "peinture automobile",
+        "mastic carrosserie",
+        "redresser une aile",
+        "repeindre une aile"
+      ]
+    ]
+  }
+}

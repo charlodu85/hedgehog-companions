@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "sprite_version": 2,
+  "companions": [
+    {
+      "slug": "workshop",
+      "name": "Workshop Hedgehog",
+      "description": "DIY, tools, woodwork and bench repairs.",
+      "spritesheet": "companions/workshop/spritesheet.png",
+      "preview": "companions/workshop/preview.png"
+    },
+    {
+      "slug": "welder",
+      "name": "Welder Hedgehog",
+      "description": "Welding, metal fabrication and shop safety.",
+      "spritesheet": "companions/welder/spritesheet.png",
+      "preview": "companions/welder/preview.png"
+    },
+    {
+      "slug": "mechanic",
+      "name": "Mechanic Hedgehog",
+      "description": "Vehicle repairs, diagnostics and restoration.",
+      "spritesheet": "companions/mechanic/spritesheet.png",
+      "preview": "companions/mechanic/preview.png"
+    },
+    {
+      "slug": "bodywork",
+      "name": "Auto Body Hedgehog",
+      "description": "Bodywork, panel repair and automotive paint. Olive overalls with a Firebird-inspired badge.",
+      "spritesheet": "companions/bodywork/spritesheet.png",
+      "preview": "companions/bodywork/preview.png"
+    },
+    {
+      "slug": "office",
+      "name": "Desk Hedgehog",
+      "description": "Computer tasks, scripts and desk work.",
+      "spritesheet": "companions/office/spritesheet.png",
+      "preview": "companions/office/preview.png"
+    },
+    {
+      "slug": "city-builder",
+      "name": "City Builder Hedgehog",
+      "description": "City-building games, urban layouts and map-making.",
+      "spritesheet": "companions/city-builder/spritesheet.png",
+      "preview": "companions/city-builder/preview.png"
+    },
+    {
+      "slug": "3d-modeler",
+      "name": "3D Modeler Hedgehog",
+      "description": "Modeling, texturing, printing and asset exports.",
+      "spritesheet": "companions/3d-modeler/spritesheet.png",
+      "preview": "companions/3d-modeler/preview.png"
+    },
+    {
+      "slug": "graphic-designer",
+      "name": "Graphic Designer Hedgehog",
+      "description": "Logos, posters, type and visual identities.",
+      "spritesheet": "companions/graphic-designer/spritesheet.png",
+      "preview": "companions/graphic-designer/preview.png"
+    },
+    {
+      "slug": "sound-tech",
+      "name": "Sound Technician Hedgehog",
+      "description": "DJ sets, sound systems and live production.",
+      "spritesheet": "companions/sound-tech/spritesheet.png",
+      "preview": "companions/sound-tech/preview.png"
+    },
+    {
+      "slug": "urbex",
+      "name": "Urban Explorer Hedgehog",
+      "description": "Abandoned architecture and documenting old industrial places.",
+      "spritesheet": "companions/urbex/spritesheet.png",
+      "preview": "companions/urbex/preview.png"
+    },
+    {
+      "slug": "weekend",
+      "name": "Weekend Hedgehog",
+      "description": "Downtime, a slow weekend and days off.",
+      "spritesheet": "companions/weekend/spritesheet.png",
+      "preview": "companions/weekend/preview.png"
+    },
+    {
+      "slug": "science",
+      "name": "Science Hedgehog",
+      "description": "Experiments, lab work and general science.",
+      "spritesheet": "companions/science/spritesheet.png",
+      "preview": "companions/science/preview.png"
+    },
+    {
+      "slug": "nature",
+      "name": "Nature Hedgehog",
+      "description": "Field notes, plants and gardening.",
+      "spritesheet": "companions/nature/spritesheet.png",
+      "preview": "companions/nature/preview.png"
+    },
+    {
+      "slug": "astronomy",
+      "name": "Astronomer Hedgehog",
+      "description": "Telescopes, planets and the night sky.",
+      "spritesheet": "companions/astronomy/spritesheet.png",
+      "preview": "companions/astronomy/preview.png"
+    },
+    {
+      "slug": "weather",
+      "name": "Weather Watcher Hedgehog",
+      "description": "Forecasts, clouds and atmospheric observations.",
+      "spritesheet": "companions/weather/spritesheet.png",
+      "preview": "companions/weather/preview.png"
+    },
+    {
+      "slug": "geology",
+      "name": "Geologist Hedgehog",
+      "description": "Rock formations, fossils and minerals.",
+      "spritesheet": "companions/geology/spritesheet.png",
+      "preview": "companions/geology/preview.png"
+    },
+    {
+      "slug": "wildlife",
+      "name": "Wildlife Watcher Hedgehog",
+      "description": "Wild animals, field sightings and tracks.",
+      "spritesheet": "companions/wildlife/spritesheet.png",
+      "preview": "companions/wildlife/preview.png"
+    },
+    {
+      "slug": "cooking",
+      "name": "Chef Hedgehog",
+      "description": "Recipes, ingredients and meal prep.",
+      "spritesheet": "companions/cooking/spritesheet.png",
+      "preview": "companions/cooking/preview.png"
+    },
+    {
+      "slug": "history",
+      "name": "Historian Hedgehog",
+      "description": "Historic places, archives and past events.",
+      "spritesheet": "companions/history/spritesheet.png",
+      "preview": "companions/history/preview.png"
+    },
+    {
+      "slug": "travel",
+      "name": "Traveler Hedgehog",
+      "description": "Routes, trips and travel planning.",
+      "spritesheet": "companions/travel/spritesheet.png",
+      "preview": "companions/travel/preview.png"
+    },
+    {
+      "slug": "languages",
+      "name": "Translator Hedgehog",
+      "description": "Translation, vocabulary and language practice.",
+      "spritesheet": "companions/languages/spritesheet.png",
+      "preview": "companions/languages/preview.png"
+    },
+    {
+      "slug": "cinema",
+      "name": "Cinema Hedgehog",
+      "description": "Films, shooting, editing and visual storytelling.",
+      "spritesheet": "companions/cinema/spritesheet.png",
+      "preview": "companions/cinema/preview.png"
+    },
+    {
+      "slug": "organization",
+      "name": "Organizer Hedgehog",
+      "description": "Checklists, routines and project planning.",
+      "spritesheet": "companions/organization/spritesheet.png",
+      "preview": "companions/organization/preview.png"
+    },
+    {
+      "slug": "gamer",
+      "name": "Gamer Hedgehog",
+      "description": "General gaming, co-op and game recommendations.",
+      "spritesheet": "companions/gamer/spritesheet.png",
+      "preview": "companions/gamer/preview.png"
+    }
+  ]
+}
